@@ -1,0 +1,136 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f5fa;
+    color: #333;
+}
+
+.navbar {
+    background: #172554;
+    color: white;
+    padding: 18px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 35px auto;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    color: #172554;
+    margin-bottom: 8px;
+}
+
+.profile-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.profile-image {
+    background: #172554;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+.avatar {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background: white;
+    color: #172554;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 55px;
+    margin: 0 auto 15px;
+}
+
+.profile-image h2 {
+    margin-bottom: 8px;
+}
+
+.profile-image p {
+    color: #dbeafe;
+}
+
+.profile-details {
+    padding: 30px;
+}
+
+.profile-details h2 {
+    color: #172554;
+    margin-bottom: 25px;
+}
+
+.details-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.detail {
+    background: #f3f5fa;
+    padding: 18px;
+    border-radius: 8px;
+    border-left: 4px solid #2563eb;
+}
+
+.detail label {
+    display: block;
+    color: #64748b;
+    font-size: 14px;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.detail p {
+    font-size: 16px;
+    color: #172554;
+    font-weight: bold;
+    overflow-wrap: anywhere;
+}
+
+.message {
+    margin-top: 20px;
+    color: #dc2626;
+    font-weight: bold;
+}
+
+@media (max-width: 600px) {
+
+    .details-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .navbar {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .profile-details {
+        padding: 20px;
+    }
+}

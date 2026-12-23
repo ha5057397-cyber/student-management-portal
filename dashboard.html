@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UAF Student Dashboard</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+
+<div class="layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <div class="brand">
+            <span>🎓</span>
+            <h2>UAF Portal</h2>
+        </div>
+
+        <p class="menu-title">MAIN MENU</p>
+
+        <a href="dashboard.html" class="active">🏠 Dashboard</a>
+        <a href="students.html">👨‍🎓 Students</a>
+        <a href="teachers.html">👨‍🏫 Teachers</a>
+        <a href="courses.html">📚 Courses</a>
+        <a href="attendance.html">📅 Attendance</a>
+        <a href="results.html">📊 Results</a>
+        <a href="profile.html">👤 My Profile</a>
+
+        <button class="logout" onclick="logout()">↪ Logout</button>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <h2>Dashboard</h2>
+                <p>University of Agriculture Faisalabad</p>
+            </div>
+
+            <div class="profile">
+                <span>👤</span>
+                <div>
+                    <strong>Student</strong>
+                    <small>UAF Account</small>
+                </div>
+            </div>
+        </header>
+
+        <section class="welcome">
+            <h1>Welcome Back, Student! 👋</h1>
+            <p>Here is your academic overview.</p>
+        </section>
+
+        <!-- STATISTICS -->
+        <section class="stats">
+
+            <div class="stat-card">
+                <span>👨‍🎓</span>
+                <h3>Students</h3>
+                <h2 id="totalStudents">0</h2>
+                <p>Total Registered</p>
+            </div>
+
+            <div class="stat-card">
+                <span>📚</span>
+                <h3>Courses</h3>
+                <h2 id="totalCourses">0</h2>
+                <p>Available Courses</p>
+            </div>
+
+            <div class="stat-card">
+                <span>📅</span>
+                <h3>Attendance</h3>
+                <h2 id="totalAttendance">0</h2>
+                <p>Attendance Record</p>
+            </div>
+
+            <div class="stat-card">
+                <span>📊</span>
+                <h3>Results</h3>
+                <h2 id="totalResults">0</h2>
+                <p>Academic Results</p>
+            </div>
+
+        </section>
+
+        <!-- MODULES -->
+        <section class="modules">
+            <h2>Portal Services</h2>
+
+            <div class="module-grid">
+
+                <div class="module-card">
+                    <span>👨‍🎓</span>
+                    <h3>Student Management</h3>
+                    <p>Manage student records and information.</p>
+                    <a href="students.html"><button>Open Module →</button></a>
+                </div>
+
+                <div class="module-card">
+                    <span>👨‍🏫</span>
+                    <h3>Teacher Management</h3>
+                    <p>View and manage teacher details.</p>
+                    <a href="teachers.html"><button>Open Module →</button></a>
+                </div>
+
+                <div class="module-card">
+                    <span>📚</span>
+                    <h3>Courses & Subjects</h3>
+                    <p>Explore courses and subject details.</p>
+                    <a href="courses.html"><button>Open Module →</button></a>
+                </div>
+
+                <div class="module-card">
+                    <span>📅</span>
+                    <h3>Attendance</h3>
+                    <p>Check your attendance records.</p>
+                    <a href="attendance.html"><button>Open Module →</button></a>
+                </div>
+
+                <div class="module-card">
+                    <span>📊</span>
+                    <h3>Examination Results</h3>
+                    <p>View academic examination results.</p>
+                    <a href="results.html"><button>Open Module →</button></a>
+                </div>
+
+                <div class="module-card">
+                    <span>👤</span>
+                    <h3>Student Profile</h3>
+                    <p>View your personal information.</p>
+                    <a href="profile.html"><button>Open Module →</button></a>
+                </div>
+
+            </div>
+        </section>
+
+        <footer>
+            © 2026 University of Agriculture Faisalabad
+        </footer>
+
+    </main>
+</div>
+
+<script>
+    function logout() {
+        window.location.href = "index.html";
+    }
+</script>
+<script src="dashboard.js"></script>
+</body>
+</html>

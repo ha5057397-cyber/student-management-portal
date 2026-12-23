@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UAF Teacher Management</title>
+    <link rel="stylesheet" href="teachers.css">
+</head>
+<body>
+
+<header>
+    <h2>🎓 UAF Student Portal</h2>
+    <a href="dashboard.html">← Back to Dashboard</a>
+</header>
+
+<main class="container">
+
+    <div class="page-heading">
+        <div>
+            <h1>Teacher Management</h1>
+            <p>University of Agriculture Faisalabad</p>
+        </div>
+
+        <div class="total-box">
+            Total Teachers:
+            <strong id="totalTeachers">0</strong>
+        </div>
+    </div>
+
+    <!-- TEACHER FORM -->
+
+    <section class="form-card">
+
+        <h2 id="formTitle">Add New Teacher</h2>
+
+        <form id="teacherForm">
+
+            <input type="hidden" id="editIndex">
+
+            <div class="form-grid">
+
+                <div>
+                    <label>Teacher ID</label>
+                    <input type="text" id="teacherId"
+                    placeholder="Enter Teacher ID" required>
+                </div>
+
+                <div>
+                    <label>Teacher Name</label>
+                    <input type="text" id="teacherName"
+                    placeholder="Enter Teacher Name" required>
+                </div>
+
+                <div>
+                    <label>Email Address</label>
+                    <input type="email" id="teacherEmail"
+                    placeholder="Enter Email Address" required>
+                </div>
+
+                <div>
+                    <label>Department</label>
+                    <select id="department" required>
+                        <option value="">Select Department</option>
+                        <option>Computer Science</option>
+                        <option>Agriculture</option>
+                        <option>Food Science</option>
+                        <option>Engineering</option>
+                        <option>Business Administration</option>
+                        <option>Mathematics</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label>Qualification</label>
+                    <select id="qualification" required>
+                        <option value="">Select Qualification</option>
+                        <option>BS</option>
+                        <option>MS</option>
+                        <option>MPhil</option>
+                        <option>PhD</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label>Phone Number</label>
+                    <input type="tel" id="teacherPhone"
+                    placeholder="Enter Phone Number" required>
+                </div>
+
+            </div>
+
+            <div class="form-buttons">
+                <button type="submit" id="saveButton">
+                    Add Teacher
+                </button>
+
+                <button type="button" id="cancelButton"
+                class="cancel" hidden>
+                    Cancel Edit
+                </button>
+            </div>
+
+        </form>
+
+    </section>
+
+    <!-- TEACHER TABLE -->
+
+    <section class="table-card">
+
+        <div class="table-heading">
+            <h2>All Teachers</h2>
+
+            <input type="search" id="searchTeacher"
+            placeholder="Search teacher...">
+        </div>
+
+        <div class="table-wrapper">
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Teacher ID</th>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Department</th>
+                        <th>Qualification</th>
+                        <th>Phone</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+
+                <tbody id="teacherTable">
+                    <tr>
+                        <td colspan="7">
+                            No teachers added yet.
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+
+        </div>
+
+    </section>
+
+</main>
+
+<script src="teachers.js"></script>
+
+</body>
+</html>

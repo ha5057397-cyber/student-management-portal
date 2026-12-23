@@ -1,0 +1,206 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f1f5f9;
+    padding: 25px;
+}
+
+/* Main Container */
+.container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* Top Navigation Bar */
+.top-navbar {
+    background: #111827;
+    color: white;
+    padding: 20px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 10px;
+    margin-bottom: 25px;
+}
+
+.top-navbar h2 {
+    color: white;
+    font-size: 20px;
+}
+
+/* Back to Dashboard Button */
+.back-btn {
+    display: inline-block;
+    background: #123dcc;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.back-btn:hover {
+    background: #087ec2;
+}
+
+/* Page Header */
+header {
+    background: linear-gradient(135deg, #082b75, #168bd1);
+    color: white;
+    padding: 30px;
+    text-align: center;
+    border-radius: 12px;
+    margin-bottom: 25px;
+}
+
+header h1 {
+    margin-bottom: 10px;
+    font-size: 28px;
+}
+
+header p {
+    font-size: 15px;
+}
+
+/* Attendance Cards */
+.attendance-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    box-shadow: 0 5px 20px #00000010;
+}
+
+.attendance-card h2 {
+    color: #102b55;
+    margin-bottom: 20px;
+    font-size: 22px;
+}
+
+/* Date Input */
+.date-box {
+    margin-bottom: 20px;
+}
+
+.date-box label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #26364d;
+}
+
+.date-box input {
+    padding: 11px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+/* Tables */
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 650px;
+}
+
+th {
+    background: #082b75;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+td {
+    padding: 14px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+    color: #333;
+}
+
+tr:hover {
+    background: #f1f5f9;
+}
+
+/* Attendance Status */
+select {
+    padding: 9px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+/* Save Attendance Button */
+button {
+    background: #087ec2;
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 7px;
+    margin-top: 20px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+button:hover {
+    background: blue;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+
+    body {
+        padding: 12px;
+    }
+
+    .top-navbar {
+        padding: 15px;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .top-navbar h2 {
+        font-size: 17px;
+    }
+
+    .attendance-card {
+        padding: 15px;
+    }
+
+    header h1 {
+        font-size: 23px;
+    }
+
+}
+/* Present and Absent Status Colors */
+
+.status-select {
+    padding: 9px 15px;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    text-align: center;
+    cursor: pointer;
+    min-width: 110px;
+}
+
+.present-status {
+    background: #16a34a;
+    color: white;
+}
+
+.absent-status {
+    background: #dc2626;
+    color: white;
+}

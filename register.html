@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UAF Student Registration</title>
+    <link rel="stylesheet" href="register.css">
+</head>
+<body>
+
+    <div class="page">
+
+        <div class="registration-card">
+
+            <div class="logo">🎓</div>
+
+            <h1>Student Registration</h1>
+
+            <p class="subtitle">
+                University of Agriculture Faisalabad
+            </p>
+
+            <form id="registerForm">
+
+                <label>Full Name</label>
+                <input type="text" id="fullName"
+                placeholder="Enter Full Name" required>
+
+                <label>Student ID</label>
+                <input type="text" id="studentId"
+                placeholder="Create Student ID" required>
+
+                <label>Email Address</label>
+                <input type="email" id="email"
+                placeholder="Enter Email Address" required>
+
+                <label>Phone Number</label>
+                <input type="tel" id="phone"
+                placeholder="Enter Phone Number" required>
+
+                <label>Department</label>
+                <select id="department" required>
+                    <option value="">Select Department</option>
+                    <option>Computer Science</option>
+                    <option>Agriculture</option>
+                    <option>Food Science</option>
+                    <option>Engineering</option>
+                    <option>Business Administration</option>
+                </select>
+
+                <label>Semester</label>
+                <select id="semester" required>
+                    <option value="">Select Semester</option>
+                    <option>1st Semester</option>
+                    <option>2nd Semester</option>
+                    <option>3rd Semester</option>
+                    <option>4th Semester</option>
+                    <option>5th Semester</option>
+                    <option>6th Semester</option>
+                    <option>7th Semester</option>
+                    <option>8th Semester</option>
+                </select>
+
+                <label>Password</label>
+                <input type="password" id="password"
+                placeholder="Create Password" minlength="8" required>
+
+                <label>Confirm Password</label>
+                <input type="password" id="confirmPassword"
+                placeholder="Confirm Password" minlength="8" required>
+
+                <button type="submit">Create Account</button>
+
+            </form>
+
+            <p class="footer">
+                Already have an account?
+                <a href="index.html">Login Here</a>
+                <br><br>
+                UAF - Faisalabad
+                <br>
+                Student Management System
+            </p>
+
+        </div>
+
+    </div>
+
+    <script src="register.js"></script>
+
+</body>
+</html>
